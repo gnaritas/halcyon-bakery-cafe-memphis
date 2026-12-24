@@ -1,0 +1,122 @@
+/* Halcyon Bakery & Café — Cooper-Young, Memphis TN. Custom hand-rolled sheet. Built 2026-12-23. */
+:root{
+  --paper:#f7f2e7;
+  --paper-hi:#fffdf6;
+  --ink:#23272b;
+  --ink-soft:#5a5648;
+  --blue:#35596f;
+  --blue-dk:#233f4f;
+  --rule:#d8cdb8;
+  --gold:#a8823d;
+}
+*{box-sizing:border-box}
+html{font-size:17px}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,"Palatino Linotype",Palatino,"Times New Roman",serif;
+  line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--blue-dk)}
+a:hover{color:var(--gold)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+/* masthead */
+.mast{background:var(--paper-hi);border-bottom:1px solid var(--rule)}
+.brand{display:block;text-align:center;text-decoration:none;color:var(--ink);padding:22px 12px 10px}
+.brand b{display:block;font-weight:400;font-size:2rem;letter-spacing:.32em;text-indent:.32em}
+.brand i{display:block;font-style:normal;font-size:.7rem;letter-spacing:.3em;text-indent:.3em;color:var(--ink-soft);margin-top:6px}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 26px;padding:10px 14px 14px;
+  font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.nav a{text-decoration:none;color:var(--ink-soft)}
+.nav a:hover,.nav a[aria-current]{color:var(--blue-dk)}
+.nav a[aria-current]{border-bottom:2px solid var(--gold)}
+/* hero */
+.hero{background:var(--blue-dk);color:#f3eee2;text-align:center;padding:64px 18px 60px;
+  border-bottom:4px solid var(--gold)}
+.kicker{font-size:.78rem;letter-spacing:.28em;text-indent:.28em;text-transform:uppercase;color:#cbb783;margin:0 0 18px}
+.hero h1{font-weight:400;font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 auto;max-width:21ch}
+.hero .lede{max-width:56ch;margin:22px auto 0;font-size:1.06rem;color:#e6dfcd}
+.chiprow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.chip{border:1px solid #cbb783;border-radius:999px;padding:7px 16px;font-size:.8rem;letter-spacing:.1em;color:#f3eee2}
+.chip strong{font-weight:400;color:#cbb783}
+.ctas{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;text-decoration:none;font-size:.95rem;letter-spacing:.06em}
+.btn-solid{background:#f3eee2;color:var(--blue-dk)}
+.btn-solid:hover{background:#fff;color:var(--blue-dk)}
+.btn-line{border:1px solid #cbb783;color:#f3eee2}
+.btn-line:hover{border-color:#f3eee2;color:#fff}
+/* sections */
+section.block{padding:44px 0 10px}
+h2{font-weight:400;font-size:1.45rem;letter-spacing:.02em;margin:0 0 6px}
+h2 .amp{font-style:italic;color:var(--blue)}
+.deck{color:var(--ink-soft);max-width:62ch;margin:0 0 26px}
+.rule-orn{text-align:center;color:var(--gold);letter-spacing:.6em;margin:34px 0 6px;font-size:1rem}
+/* card grids */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:820px){.grid3{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}}
+.card{background:var(--paper-hi);border:1px solid var(--rule);padding:24px 22px 20px}
+.card h3{font-weight:400;font-size:1.12rem;margin:0 0 8px;letter-spacing:.02em}
+.card h3 a{text-decoration:none}
+.card p{margin:0 0 12px;font-size:.96rem;color:var(--ink-soft)}
+.card .more{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.tag{display:block;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+/* lists — menu-ish */
+.mlist{list-style:none;margin:0 0 24px;padding:0;max-width:640px}
+.mlist li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.mlist .n{font-weight:400}
+.mlist .d{color:var(--ink-soft);font-size:.92rem;text-align:right;flex:0 1 auto}
+.note{font-size:.92rem;color:var(--ink-soft);max-width:62ch}
+/* two-col page layout */
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px;align-items:start}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+.lede-page{padding:40px 0 8px}
+.lede-page .kicker{color:var(--blue);margin-bottom:12px}
+.lede-page h1{font-weight:400;font-size:clamp(1.7rem,4.4vw,2.5rem);line-height:1.15;margin:0 0 14px}
+.lede-page .deck{margin:0}
+/* aside box */
+.aside{background:var(--paper-hi);border:1px solid var(--rule);padding:22px}
+.aside h2{font-size:1.1rem}
+.aside p{font-size:.93rem;color:var(--ink-soft);margin:0 0 10px}
+.aside .nap{font-style:normal;line-height:1.9}
+.aside a{word-break:break-word}
+/* timeline */
+.tline{border-left:2px solid var(--rule);padding-left:22px;margin:6px 0 26px;max-width:66ch}
+.tline li{list-style:none;margin:0 0 22px;padding:0}
+.tline h3{font-weight:400;font-size:1.05rem;margin:0 0 4px}
+.tline .when{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--blue)}
+.tline p{margin:4px 0 0;color:var(--ink-soft);font-size:.95rem}
+/* map */
+.map{border:0;width:100%;height:340px;display:block;filter:saturate(.85)}
+.map-card{border:1px solid var(--rule);background:var(--paper-hi);padding:0 0 4px}
+.map-cap{font-size:.85rem;color:var(--ink-soft);padding:10px 16px 12px;margin:0}
+/* form */
+form.postcard{display:grid;gap:14px;max-width:560px}
+label{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+input,select,textarea{font:inherit;width:100%;padding:11px 12px;border:1px solid var(--rule);
+  background:var(--paper-hi);color:var(--ink)}
+textarea{min-height:150px;resize:vertical}
+button.go{justify-self:start;padding:13px 30px;background:var(--blue-dk);color:#f3eee2;border:0;
+  font:inherit;letter-spacing:.08em;cursor:pointer}
+button.go:hover{background:var(--blue)}
+.privacy-note{font-size:.82rem;color:var(--ink-soft)}
+/* footer */
+footer.footline{margin-top:56px;border-top:1px solid var(--rule);background:var(--paper-hi);
+  padding:30px 18px 36px;text-align:center;font-size:.85rem;color:var(--ink-soft)}
+footer.footline .fnap{font-style:normal;line-height:1.9}
+footer.footline a{color:var(--ink-soft);text-decoration:none;margin:0 8px}
+footer.footline a:hover{color:var(--blue-dk)}
+footer.footline .fcopy{margin-top:14px;font-size:.78rem;letter-spacing:.08em}
+/* socials line */
+.socials{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:.8rem;
+  letter-spacing:.14em;text-transform:uppercase;margin:18px 0 4px}
+/* prose pages */
+.prose{max-width:64ch}
+.prose h2{margin-top:26px}
+.prose p{margin:0 0 14px}
+a.back{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+/* 404 */
+.alien{text-align:center;padding:80px 20px 60px}
+.alien h1{font-weight:400;font-size:2rem;margin:0 0 10px}
+.alien p{color:var(--ink-soft)}
+
+/* skip link */
+.skip{position:absolute;left:-9999px;top:0;background:var(--paper-hi);color:var(--blue-dk);padding:10px 16px;z-index:10;border:1px solid var(--rule)}
+.skip:focus{left:8px;top:8px}

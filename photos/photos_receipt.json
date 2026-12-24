@@ -1,0 +1,46 @@
+{
+ "slug": "halcyon-bakery-cafe-memphis",
+ "biz": "Halcyon Bakery & Cafe",
+ "matched_name": "Halcyon Bakery & Caf\u00e9",
+ "matched_addr": "945 South Cooper Street, Memphis, TN 38104",
+ "source": "instagram-profile",
+ "detail_name": "@halcyonbakerycafe (business account, bio: French-technique bakery and coffee house opening at 945 South Cooper)",
+ "count": 4,
+ "harvested_at": "2026-12-23T16:3x-08:00",
+ "gbp": "shop_photos.py NOMATCH rc6 pre-opening (no own GBP listing yet) \u2014 documented fallback per photos-first ruling",
+ "vision_audit": "contact sheet /tmp/halcyon_sheet.jpg 2026-12-23: all brand graphics read Halcyon; The Cooper House Project = named pop-up venue (partner space), not a signage mismatch; graphics/announcement tiles excluded; 4 chosen are venue/product/founder photos",
+ "photos": [
+  {
+   "file": "ig_945415145.jpg",
+   "bytes": 43968,
+   "w": 640,
+   "h": 640,
+   "sha256": "123a5d2b477fa8c414e01057c0442c7a7714e691f9cf7648037412026cc5b96e",
+   "alt": "Pastry trays filling up at a Halcyon pop-up morning in Cooper-Young"
+  },
+  {
+   "file": "ig_892370441.jpg",
+   "bytes": 27989,
+   "w": 640,
+   "h": 640,
+   "sha256": "f8f18e91b5fa713fad6780e8a4d15e0abb88038e44597468b91180eae8340675",
+   "alt": "The Halcyon counter at a pop-up morning at The Cooper House Project"
+  },
+  {
+   "file": "ig_919716874.jpg",
+   "bytes": 25640,
+   "w": 640,
+   "h": 640,
+   "sha256": "4f297b825d558f3b7c0251f7aa8b0e4fdbac9082812a517dc6f3a7d034652945",
+   "alt": "Reggie Edwards, founder of Halcyon Bakery & Cafe"
+  },
+  {
+   "file": "ig_939084965.jpg",
+   "bytes": 24280,
+   "w": 640,
+   "h": 640,
+   "sha256": "e7bed14b9bfa3521625a2a19aac4bd6b965dec1f345fe0a0a4b51e29d64e2b4a",
+   "alt": "Reggie Edwards talking at a Memphis small-business community event"
+  }
+ ]
+}
